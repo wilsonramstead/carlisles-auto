@@ -1,0 +1,761 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<!-- DEMO: remove noindex when site goes live -->
+<meta name="robots" content="noindex">
+<title>Carlisle&rsquo;s Auto Service — Mercedes-Benz Specialist &amp; Auto Repair in Lakeland, FL</title>
+<meta name="description" content="Lakeland&rsquo;s Mercedes-Benz specialist on S Lake Parker Ave — deep Benz expertise, classic Benz care and honest general repair for all makes, a lot cheaper than the dealer. 4.6 stars across 141 Google reviews. Call or text (863) 683-0895.">
+
+<!-- Open Graph / social preview -->
+<meta property="og:type" content="business.business">
+<meta property="og:title" content="Carlisle&rsquo;s Auto Service — Mercedes-Benz Specialist in Lakeland, FL">
+<meta property="og:description" content="4.6 stars. 141 reviews. Lakeland&rsquo;s Mercedes-Benz whisperer — deep Benz know-how, classic Benz care and honest repair for all makes, a lot cheaper than the dealer.">
+<meta property="og:url" content="https://wilsonramstead.github.io/carlisles-auto/">
+<meta property="og:image" content="https://images.unsplash.com/photo-1662582038104-f3d660ebad6a?w=1200&h=630&fit=crop&auto=format&q=70">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Carlisle&rsquo;s Auto Service — Lakeland, FL">
+<meta name="twitter:description" content="4.6 stars across 141 reviews. Lakeland&rsquo;s Mercedes-Benz specialist — classic Benz care and honest repair for all makes.">
+<meta name="twitter:image" content="https://images.unsplash.com/photo-1662582038104-f3d660ebad6a?w=1200&h=630&fit=crop&auto=format&q=70">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Ramaraja&family=Biryani:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "AutoRepair",
+  "name": "Carlisle's Auto Service",
+  "description": "Independent Mercedes-Benz specialist and full-service auto repair shop in Lakeland, Florida — deep Benz expertise, classic Benz care, A/C service and honest general repair for all makes and models.",
+  "url": "https://wilsonramstead.github.io/carlisles-auto/",
+  "image": "https://images.unsplash.com/photo-1662582038104-f3d660ebad6a?w=1200&h=630&fit=crop&auto=format&q=70",
+  "telephone": "+18636830895",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "324 S Lake Parker Ave",
+    "addressLocality": "Lakeland",
+    "addressRegion": "FL",
+    "postalCode": "33801",
+    "addressCountry": "US"
+  },
+  "areaServed": "Lakeland, FL",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.6",
+    "reviewCount": "141"
+  }
+}
+</script>
+
+<style>
+  :root{
+    --espresso:#211610;      /* warm brown-black base */
+    --espresso-2:#2b1e15;
+    --walnut:#3a2818;
+    --walnut-2:#4c3625;
+    --walnut-3:#5f4632;
+    --cream:#f6efe2;         /* warm ivory background */
+    --cream-2:#efe4d1;
+    --card:#fbf6ec;
+    --line:#e4d8c3;
+    --line-dk:rgba(255,255,255,.12);
+    --sand:#a98d67;          /* mid warm tan */
+    --sand-2:#c3ab88;
+    --sand-lt:#ddccae;
+    --cognac:#b56a2f;        /* warm cognac / leather accent */
+    --cognac-deep:#8c4d1e;
+    --cognac-bright:#d18a4c;
+    --cognac-tint:#f3e3d1;
+    --gold:#c69233;          /* star gold */
+    --text:#2c211a;
+    --muted:#6e5c4b;
+    --radius:15px;
+    --radius-sm:10px;
+    --shadow:0 24px 52px -26px rgba(33,22,16,.55);
+    --shadow-sm:0 12px 28px -18px rgba(33,22,16,.5);
+    --maxw:1160px;
+  }
+
+  *{box-sizing:border-box}
+  html,body{overflow-x:clip}
+  html{scroll-behavior:smooth}
+  body{
+    margin:0;
+    font-family:"Biryani",system-ui,-apple-system,Segoe UI,Roboto,sans-serif;
+    color:var(--text);
+    background:var(--cream);
+    line-height:1.7;
+    font-size:17px;
+    font-weight:400;
+    -webkit-font-smoothing:antialiased;
+  }
+  @media (max-width:560px){ body{font-size:16px} }
+
+  h1,h2,h3{font-family:"Ramaraja",Georgia,"Times New Roman",serif;font-weight:400;line-height:1.08;margin:0;letter-spacing:.2px}
+  p{margin:0 0 1rem}
+  a{color:var(--cognac-deep)}
+  img{max-width:100%;display:block}
+
+  .wrap{max-width:var(--maxw);margin:0 auto;padding-left:24px;padding-right:24px}
+
+  .eyebrow{
+    font-family:"Biryani",sans-serif;font-weight:700;font-size:.7rem;letter-spacing:.24em;
+    text-transform:uppercase;color:var(--cognac-deep);margin:0 0 1rem;display:flex;align-items:center;gap:.7rem;
+  }
+  .eyebrow::before{content:"";width:28px;height:2px;background:var(--cognac);display:inline-block;flex:0 0 auto}
+  .eyebrow.center{justify-content:center}
+  .eyebrow.light{color:var(--cognac-bright)}
+  .eyebrow.light::before{background:var(--cognac-bright)}
+
+  /* ---------- Buttons ---------- */
+  .btn{
+    display:inline-flex;align-items:center;gap:.55rem;justify-content:center;
+    font-family:"Biryani",sans-serif;font-weight:700;font-size:.96rem;letter-spacing:.01em;
+    padding-top:.82rem;padding-bottom:.82rem;padding-left:1.45rem;padding-right:1.45rem;
+    border-radius:4px;border:1px solid transparent;
+    text-decoration:none;cursor:pointer;transition:transform .15s ease, box-shadow .15s ease, background .15s ease, border-color .15s ease, color .15s ease;
+    min-width:0;
+  }
+  .btn svg{width:18px;height:18px;flex:0 0 auto}
+  .btn-primary{background:var(--cognac);color:#fff;box-shadow:var(--shadow-sm)}
+  .btn-primary:hover{background:var(--cognac-deep);transform:translateY(-2px)}
+  .btn-dark{background:var(--espresso);color:#f4ead9;border-color:var(--espresso)}
+  .btn-dark:hover{background:#000;transform:translateY(-2px)}
+  .btn-ghost{background:transparent;color:var(--espresso);border-color:rgba(33,22,16,.28)}
+  .btn-ghost:hover{border-color:var(--espresso);background:rgba(33,22,16,.05)}
+  .btn-onhero{background:var(--cream);color:var(--espresso);border-color:var(--cream)}
+  .btn-onhero:hover{background:#fff;transform:translateY(-2px)}
+  .btn-outline-lt{background:transparent;color:#f4ead9;border-color:rgba(255,255,255,.42)}
+  .btn-outline-lt:hover{border-color:#fff;background:rgba(255,255,255,.1)}
+  :focus-visible{outline:3px solid var(--cognac-bright);outline-offset:3px;border-radius:3px}
+
+  /* ---------- Header ---------- */
+  header.site{
+    position:sticky;top:0;z-index:50;
+    background:rgba(246,239,226,.93);
+    backdrop-filter:saturate(140%) blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .bar{display:flex;align-items:center;justify-content:space-between;gap:14px;padding-top:13px;padding-bottom:13px}
+  .brand{display:flex;align-items:center;gap:13px;min-width:0;text-decoration:none;color:var(--espresso)}
+  .brand .mark{
+    flex:0 0 auto;width:47px;height:47px;border-radius:50%;
+    background:radial-gradient(circle at 34% 28%, #4c3625, var(--espresso));
+    display:grid;place-items:center;color:var(--sand-lt);
+    box-shadow:var(--shadow-sm), inset 0 0 0 1px rgba(255,255,255,.14);
+    font-family:"Ramaraja",serif;font-weight:400;font-size:1.5rem;line-height:1;
+  }
+  .brand .bname{min-width:0}
+  .brand .bname strong{
+    display:block;font-family:"Ramaraja",serif;font-weight:400;
+    font-size:1.32rem;line-height:1.04;color:var(--espresso);white-space:normal;overflow-wrap:break-word;letter-spacing:.3px;
+  }
+  .brand .bname span{
+    display:block;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;
+    color:var(--sand);font-weight:700;margin-top:4px;font-family:"Biryani",sans-serif;
+  }
+  .header-call{flex:0 0 auto}
+  .header-call .btn{padding-top:.62rem;padding-bottom:.62rem;padding-left:1.05rem;padding-right:1.05rem;font-size:.92rem}
+  .header-call .lbl{display:inline}
+
+  @media (max-width:560px){
+    .brand .mark{width:41px;height:41px;font-size:1.28rem}
+    .brand .bname strong{font-size:1.06rem;line-height:1.14;max-width:11em}
+    .brand .bname span{font-size:.55rem;letter-spacing:.14em}
+    .header-call .btn{padding-left:.82rem;padding-right:.82rem}
+    .header-call .lbl{display:none}
+    .brand{gap:10px}
+  }
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;color:#f1e7d6;overflow:hidden;background:var(--espresso)}
+  .hero-media{position:absolute;inset:0;z-index:0}
+  .hero-media img{width:100%;height:100%;object-fit:cover}
+  .hero-media::after{
+    content:"";position:absolute;inset:0;
+    background:
+      linear-gradient(180deg, rgba(28,18,12,.7) 0%, rgba(28,18,12,.48) 42%, rgba(28,18,12,.9) 100%),
+      linear-gradient(90deg, rgba(28,18,12,.92) 0%, rgba(28,18,12,.44) 58%, rgba(28,18,12,.14) 100%);
+  }
+  .hero-inner{position:relative;z-index:1;padding-top:80px;padding-bottom:90px}
+  .hero-grid{display:grid;grid-template-columns:1.1fr .9fr;gap:44px;align-items:center}
+  .hero h1{font-size:clamp(2.7rem,6.4vw,4.7rem);color:#fff;letter-spacing:.4px;line-height:1.02}
+  .hero h1 em{font-style:italic;color:var(--cognac-bright)}
+  .hero .lede{font-size:1.14rem;max-width:40ch;color:#e4d6c2;margin-top:1.2rem;line-height:1.72}
+  .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:1.8rem}
+  .hero-badges{display:flex;flex-wrap:wrap;gap:10px;margin-top:1.75rem}
+  .chip{
+    display:inline-flex;align-items:center;gap:.5rem;font-size:.82rem;font-weight:600;
+    background:rgba(255,255,255,.09);border:1px solid rgba(255,255,255,.2);
+    padding-top:.42rem;padding-bottom:.42rem;padding-left:.85rem;padding-right:.85rem;border-radius:4px;color:#efe3d1;backdrop-filter:blur(4px);
+  }
+  .chip svg{width:14px;height:14px;color:var(--cognac-bright)}
+  .chip .star{color:var(--gold)}
+
+  /* rating plate floating in hero */
+  .plate{
+    justify-self:end;
+    background:linear-gradient(160deg,#2f2016,#1a110b);
+    color:#f1e7d6;border-radius:12px;padding-top:28px;padding-bottom:26px;padding-left:30px;padding-right:30px;
+    box-shadow:var(--shadow), inset 0 0 0 1px rgba(255,255,255,.08);
+    max-width:340px;width:100%;position:relative;
+  }
+  .plate::before{
+    content:"";position:absolute;inset:8px;border:1px solid rgba(221,204,174,.22);border-radius:7px;pointer-events:none;
+  }
+  .plate .plate-ey{font-size:.64rem;letter-spacing:.22em;text-transform:uppercase;color:var(--sand-2);font-weight:700;position:relative}
+  .plate-top{display:flex;align-items:baseline;gap:13px;margin-top:10px;position:relative}
+  .plate-num{font-family:"Ramaraja",serif;font-size:3.6rem;line-height:.9;color:#fff}
+  .stars{display:inline-flex;gap:2px}
+  .stars svg{width:18px;height:18px;color:var(--gold)}
+  .plate .p-sub{font-size:.9rem;color:var(--sand-2);margin:.35rem 0 0;position:relative}
+  .plate .p-sub b{color:#fff;font-weight:700}
+  .plate-src{display:flex;align-items:center;gap:.5rem;margin-top:18px;padding-top:15px;border-top:1px solid rgba(255,255,255,.14);font-size:.8rem;color:var(--sand-2);position:relative}
+  .plate-src .g{font-weight:700;font-size:1rem;letter-spacing:.4px}
+
+  @media (max-width:880px){
+    .hero-grid{grid-template-columns:1fr;gap:30px}
+    .plate{justify-self:start;max-width:360px}
+    .hero-inner{padding-top:54px;padding-bottom:62px}
+  }
+
+  /* ---------- Trust strip ---------- */
+  .trust{background:var(--walnut)}
+  .trust .row{display:flex;flex-wrap:wrap;gap:12px 36px;justify-content:center;align-items:center;padding-top:20px;padding-bottom:20px;text-align:center;color:#e8dcc8}
+  .trust .t{display:flex;align-items:center;gap:.6rem;font-size:.92rem;font-weight:600}
+  .trust .t svg{width:19px;height:19px;color:var(--cognac-bright);flex:0 0 auto}
+  .trust .t .star{color:var(--gold)}
+  .trust .t b{color:#fff;font-weight:700}
+  .trust .sep{width:1px;height:16px;background:rgba(255,255,255,.18);display:inline-block}
+  @media (max-width:640px){ .trust .sep{display:none} }
+
+  /* ---------- Sections ---------- */
+  section{padding-top:82px;padding-bottom:82px}
+  @media (max-width:560px){ section{padding-top:56px;padding-bottom:56px} }
+  .sec-head{max-width:670px;margin-bottom:44px}
+  .sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+  .sec-head h2{font-size:clamp(2.1rem,4.8vw,3.3rem);color:var(--espresso);line-height:1.04}
+  .sec-head h2 em{font-style:italic;color:var(--cognac-deep)}
+  .sec-head p{color:var(--muted);font-size:1.05rem;margin-top:.85rem}
+
+  /* Services */
+  .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+  .svc{
+    background:var(--card);
+    padding-top:30px;padding-bottom:30px;padding-left:28px;padding-right:28px;min-width:0;
+    transition:background .2s ease;
+  }
+  .svc:hover{background:#fff}
+  .svc .ic{
+    width:50px;height:50px;border-radius:50%;background:radial-gradient(circle at 34% 28%,#4c3625,var(--espresso));
+    display:grid;place-items:center;margin-bottom:17px;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1);
+  }
+  .svc .ic svg{width:24px;height:24px;color:var(--sand-lt)}
+  .svc h3{font-size:1.5rem;color:var(--espresso);margin-bottom:.4rem;line-height:1.1}
+  .svc p{color:var(--muted);font-size:.97rem;margin:0}
+  @media (max-width:860px){ .svc-grid{grid-template-columns:repeat(2,1fr)} }
+  @media (max-width:560px){ .svc-grid{grid-template-columns:1fr} }
+
+  /* Specialist band */
+  .spec{background:var(--cream-2)}
+  .spec-grid{display:grid;grid-template-columns:1fr 1.05fr;gap:52px;align-items:center}
+  .spec-figure{position:relative;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow);min-width:0}
+  .spec-figure img{width:100%;height:100%;max-height:480px;object-fit:cover}
+  .spec-figure .tag{
+    position:absolute;left:16px;bottom:16px;background:rgba(28,18,12,.86);color:#f1e7d6;
+    font-size:.74rem;font-weight:700;letter-spacing:.04em;padding-top:.46rem;padding-bottom:.46rem;padding-left:.85rem;padding-right:.85rem;border-radius:4px;backdrop-filter:blur(4px);
+  }
+  .spec h2{font-size:clamp(2rem,4.4vw,3rem);color:var(--espresso);line-height:1.06}
+  .spec h2 em{font-style:italic;color:var(--cognac-deep)}
+  .spec p{color:var(--text)}
+  .pullquote{
+    border-left:3px solid var(--cognac);padding-left:20px;margin:26px 0 6px;
+    font-family:"Ramaraja",serif;font-size:1.55rem;line-height:1.2;color:var(--walnut);font-style:italic;
+  }
+  .pullquote cite{display:block;font-family:"Biryani",sans-serif;font-style:normal;font-size:.82rem;font-weight:700;letter-spacing:.04em;color:var(--cognac-deep);margin-top:.7rem;text-transform:uppercase}
+  .pillars{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:26px}
+  .pillar{display:flex;gap:.75rem;align-items:flex-start;min-width:0}
+  .pillar svg{width:20px;height:20px;color:var(--cognac);flex:0 0 auto;margin-top:4px}
+  .pillar b{display:block;color:var(--espresso);font-size:1rem;font-weight:700}
+  .pillar span{font-size:.9rem;color:var(--muted);line-height:1.55}
+  @media (max-width:880px){
+    .spec-grid{grid-template-columns:1fr;gap:32px}
+    .spec-figure{order:-1}
+    .pillars{grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:480px){ .pillars{grid-template-columns:1fr} }
+
+  /* Proof / stories band */
+  .proof{background:var(--espresso);color:#e6d8c4;position:relative;overflow:hidden}
+  .proof::before{
+    content:"";position:absolute;inset:0;opacity:.5;
+    background:
+      radial-gradient(circle at 82% 12%, rgba(181,106,47,.2), transparent 46%),
+      radial-gradient(circle at 8% 88%, rgba(181,106,47,.14), transparent 44%);
+  }
+  .proof .wrap{position:relative}
+  .proof .sec-head h2{color:#fff}
+  .proof .sec-head h2 em{color:var(--cognac-bright)}
+  .proof .sec-head p{color:#c8b69e}
+  .story-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+  .story{
+    background:linear-gradient(158deg,#2f2016,#1c120c);border:1px solid rgba(255,255,255,.08);border-radius:var(--radius);
+    padding-top:28px;padding-bottom:28px;padding-left:26px;padding-right:26px;min-width:0;box-shadow:var(--shadow-sm);
+  }
+  .story .big{font-family:"Ramaraja",serif;font-size:2rem;color:#fff;line-height:1;margin-bottom:.7rem}
+  .story .big em{font-style:italic;color:var(--cognac-bright)}
+  .story h3{font-family:"Biryani",sans-serif;font-weight:700;font-size:1.02rem;color:#fff;margin-bottom:.5rem;letter-spacing:0}
+  .story p{font-size:.94rem;color:#c8b69e;margin:0;line-height:1.62}
+  @media (max-width:860px){ .story-grid{grid-template-columns:1fr;max-width:560px;margin:0 auto} }
+
+  /* Reviews */
+  .rev-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .rev{
+    background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+    padding-top:30px;padding-bottom:28px;padding-left:28px;padding-right:28px;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;min-width:0;
+  }
+  .rev .qm{font-family:"Ramaraja",serif;font-size:3.4rem;line-height:.5;color:var(--cognac);height:30px}
+  .rev .stars{margin:.5rem 0 1rem}
+  .rev .stars svg{width:17px;height:17px;color:var(--gold)}
+  .rev p{font-size:1.03rem;color:var(--text);flex:1;line-height:1.62;margin:0}
+  .rev .who{display:flex;align-items:center;gap:12px;margin-top:20px;padding-top:17px;border-top:1px solid var(--line)}
+  .rev .av{width:42px;height:42px;border-radius:50%;background:radial-gradient(circle at 34% 28%,#4c3625,var(--espresso));color:var(--sand-lt);display:grid;place-items:center;font-weight:700;font-family:"Ramaraja",serif;font-size:1.15rem;flex:0 0 auto;box-shadow:inset 0 0 0 1px rgba(255,255,255,.12)}
+  .rev .who b{display:block;color:var(--espresso);font-size:.98rem;font-weight:700}
+  .rev .who span{font-size:.8rem;color:var(--muted)}
+  @media (max-width:860px){ .rev-grid{grid-template-columns:1fr;max-width:560px;margin:0 auto} }
+
+  /* Gallery */
+  .gallery{background:var(--cream)}
+  .gal-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+  .gal{position:relative;border-radius:var(--radius-sm);overflow:hidden;aspect-ratio:4/3;box-shadow:var(--shadow-sm);background:var(--walnut)}
+  .gal img{width:100%;height:100%;object-fit:cover;transition:transform .5s ease}
+  .gal:hover img{transform:scale(1.05)}
+  .gal figcaption{
+    position:absolute;left:0;right:0;bottom:0;padding-top:14px;padding-bottom:14px;padding-left:16px;padding-right:16px;font-size:.87rem;font-weight:700;color:#fff;
+    background:linear-gradient(180deg,transparent,rgba(24,15,9,.85));
+  }
+  .placeholder-note{margin-top:24px;font-size:.83rem;color:var(--muted);text-align:center;display:flex;align-items:center;gap:.5rem;justify-content:center;flex-wrap:wrap}
+  .placeholder-note svg{width:16px;height:16px;color:var(--cognac)}
+  @media (max-width:720px){ .gal-grid{grid-template-columns:1fr 1fr} }
+  @media (max-width:480px){ .gal-grid{grid-template-columns:1fr} }
+
+  /* Location / contact */
+  .contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+  .info-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding-top:14px;padding-bottom:14px;padding-left:32px;padding-right:32px;box-shadow:var(--shadow-sm)}
+  .info-row{display:flex;gap:15px;align-items:flex-start;padding-top:18px;padding-bottom:18px;border-bottom:1px solid var(--line);min-width:0}
+  .info-row:last-child{border-bottom:0}
+  .info-row .ic{width:42px;height:42px;border-radius:50%;background:radial-gradient(circle at 34% 28%,#4c3625,var(--espresso));display:grid;place-items:center;flex:0 0 auto;box-shadow:inset 0 0 0 1px rgba(255,255,255,.1)}
+  .info-row .ic svg{width:20px;height:20px;color:var(--sand-lt)}
+  .info-row .lbl{font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--sand);font-weight:700}
+  .info-row a,.info-row .val{color:var(--espresso);font-weight:700;text-decoration:none;font-size:1.06rem;overflow-wrap:break-word;display:block;margin-top:3px}
+  .info-row a:hover{color:var(--cognac-deep)}
+  .info-row .sub{font-size:.88rem;color:var(--muted);font-weight:400;margin-top:3px}
+  .contact-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+  .callout{background:linear-gradient(158deg,var(--walnut),var(--espresso));color:#e8dcc8;border-radius:var(--radius);padding-top:28px;padding-bottom:28px;padding-left:30px;padding-right:30px;margin-top:20px;position:relative;overflow:hidden}
+  .callout::after{content:"";position:absolute;top:-40px;right:-30px;width:150px;height:150px;border-radius:50%;background:radial-gradient(circle,rgba(181,106,47,.34),transparent 70%)}
+  .callout h3{color:#fff;font-size:1.7rem;margin-bottom:.4rem;position:relative;line-height:1.1}
+  .callout p{margin:0;color:#cdbca4;position:relative;font-size:.96rem}
+  .map-card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow-sm)}
+  .map-visual{
+    height:260px;position:relative;
+    background:
+      radial-gradient(circle at 32% 38%, rgba(181,106,47,.16), transparent 55%),
+      repeating-linear-gradient(0deg, rgba(33,22,16,.05) 0 1px, transparent 1px 44px),
+      repeating-linear-gradient(90deg, rgba(33,22,16,.05) 0 1px, transparent 1px 44px),
+      var(--cream-2);
+    display:grid;place-items:center;text-align:center;
+  }
+  .map-visual .road{position:absolute;top:0;bottom:0;left:52%;width:24px;background:linear-gradient(180deg,#d8c8ab,#c6b391);transform:skewX(-9deg)}
+  .map-visual .road::after{content:"";position:absolute;top:0;bottom:0;left:50%;width:3px;margin-left:-1.5px;background:repeating-linear-gradient(180deg,#f6efe2 0 14px,transparent 14px 30px)}
+  .map-pin{position:relative;z-index:2;background:var(--espresso);color:#fff;padding-top:.72rem;padding-bottom:.72rem;padding-left:1.1rem;padding-right:1.1rem;border-radius:4px;font-weight:700;font-size:.9rem;display:inline-flex;align-items:center;gap:.5rem;box-shadow:var(--shadow)}
+  .map-pin svg{width:17px;height:17px;color:var(--cognac-bright)}
+  .map-card .mc-foot{padding-top:18px;padding-bottom:18px;padding-left:22px;padding-right:22px;display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap}
+  .map-card .mc-foot .a{font-weight:700;color:var(--espresso);font-size:.95rem;min-width:0}
+  .map-card .mc-foot .a span{display:block;font-weight:400;color:var(--muted);font-size:.85rem}
+  @media (max-width:880px){ .contact-grid{grid-template-columns:1fr;gap:26px} }
+
+  /* Final CTA */
+  .final{background:var(--espresso);color:#f1e7d6;text-align:center;position:relative;overflow:hidden}
+  .final::before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 50% 120%, rgba(181,106,47,.42), transparent 60%)}
+  .final .wrap{position:relative}
+  .final h2{color:#fff;font-size:clamp(2.1rem,5.2vw,3.4rem);line-height:1.04}
+  .final h2 em{font-style:italic;color:var(--cognac-bright)}
+  .final p{color:#cdbca4;max-width:50ch;margin:1.05rem auto 0}
+  .final .hero-cta{justify-content:center;margin-top:2rem}
+
+  /* Footer */
+  footer.site{background:#170e08;color:#a58d72;padding-top:46px;padding-bottom:40px}
+  .foot-grid{display:flex;flex-wrap:wrap;gap:26px;justify-content:space-between;align-items:flex-start}
+  .foot-brand{font-family:"Ramaraja",serif;color:#fff;font-size:1.55rem;line-height:1.1}
+  .foot-brand span{display:block;font-family:"Biryani",sans-serif;font-size:.79rem;color:#a58d72;font-weight:400;margin-top:7px;letter-spacing:.05em;text-transform:uppercase}
+  footer.site a{color:#e2d4bf;text-decoration:none}
+  footer.site a:hover{color:var(--cognac-bright)}
+  .foot-contact{font-size:.93rem;line-height:1.95}
+  .foot-bottom{border-top:1px solid rgba(255,255,255,.1);margin-top:32px;padding-top:22px;display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;font-size:.8rem;color:var(--sand)}
+  .foot-bottom a{color:var(--sand-lt)}
+  .credit b{color:#e2d4bf;font-weight:700}
+
+  /* fade-ins */
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s ease, transform .7s ease}
+  .reveal.in{opacity:1;transform:none}
+  @media (prefers-reduced-motion:reduce){
+    .reveal{opacity:1;transform:none;transition:none}
+    html{scroll-behavior:auto}
+    .gal:hover img{transform:none}
+  }
+</style>
+</head>
+<body>
+
+<!-- ============ HEADER ============ -->
+<header class="site">
+  <div class="wrap bar">
+    <a class="brand" href="#top" aria-label="Carlisle's Auto Service home">
+      <span class="mark" aria-hidden="true">C</span>
+      <span class="bname">
+        <strong>Carlisle&rsquo;s Auto Service</strong>
+        <span>Mercedes-Benz Specialist &middot; Lakeland</span>
+      </span>
+    </a>
+    <div class="header-call">
+      <a class="btn btn-primary" href="tel:+18636830895">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+        <span class="lbl">(863)&nbsp;683-0895</span>
+      </a>
+    </div>
+  </div>
+</header>
+
+<span id="top"></span>
+
+<!-- ============ HERO ============ -->
+<section class="hero" aria-label="Introduction">
+  <div class="hero-media" aria-hidden="true">
+    <img src="https://images.unsplash.com/photo-1662582038104-f3d660ebad6a?w=1700&q=72&fit=crop&auto=format" alt="">
+  </div>
+  <div class="wrap hero-inner">
+    <div class="hero-grid">
+      <div>
+        <p class="eyebrow light">Lakeland, FL &middot; Mercedes-Benz specialist</p>
+        <h1>The Mercedes people in Lakeland <em>drive across town for.</em></h1>
+        <p class="lede">An independent shop on S&nbsp;Lake&nbsp;Parker&nbsp;Ave with real Mercedes-Benz depth &mdash; from modern Benz service to classic care &mdash; plus honest repair for every make. Dealer-level know-how, at a fraction of the dealer&rsquo;s bill.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="tel:+18636830895">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            Call the shop
+          </a>
+          <a class="btn btn-onhero" href="sms:+18636830895">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+            Text us
+          </a>
+        </div>
+        <div class="hero-badges">
+          <span class="chip"><svg class="star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg> 4.6 on Google &middot; 141 reviews</span>
+          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Mercedes-Benz specialist</span>
+          <span class="chip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg> Classic Benz care</span>
+        </div>
+      </div>
+      <aside class="plate" aria-label="Google review summary">
+        <div class="plate-ey">Google rating</div>
+        <div class="plate-top">
+          <div class="plate-num">4.6</div>
+          <div>
+            <div class="stars" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+              <svg viewBox="0 0 24 24" fill="currentColor" opacity=".55"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+            </div>
+            <p class="p-sub"><b>141</b> Google reviews</p>
+          </div>
+        </div>
+        <p class="p-sub" style="margin-top:14px">A specialist reputation earned one honest repair at a time &mdash; the shop Lakeland Benz owners recommend to each other.</p>
+        <div class="plate-src">
+          <span class="g"><b style="color:#4285F4">G</b><b style="color:#EA4335">o</b><b style="color:#FBBC05">o</b><b style="color:#4285F4">g</b><b style="color:#34A853">l</b><b style="color:#EA4335">e</b></span>
+          <span>Verified customer reviews</span>
+        </div>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TRUST STRIP ============ -->
+<div class="trust">
+  <div class="wrap row">
+    <span class="t"><svg class="star" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><b>4.6</b>&nbsp;across 141 reviews</span>
+    <span class="sep"></span>
+    <span class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.1 2.1-2.1-.6-.6-2.1z"/></svg><b>Mercedes-Benz</b>&nbsp;specialist</span>
+    <span class="sep"></span>
+    <span class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-4.35-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.65-7 10-7 10z"/></svg><b>Classic Benz</b>&nbsp;care</span>
+    <span class="sep"></span>
+    <span class="t"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg><b>A lot cheaper</b>&nbsp;than the dealer</span>
+  </div>
+</div>
+
+<!-- ============ SERVICES ============ -->
+<section id="services" aria-labelledby="svc-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">What we do</p>
+      <h2 id="svc-title">Benz expertise &mdash; and honest repair for everything else</h2>
+      <p>Mercedes-Benz is the specialty, from the newest models to the classics. But the same straight-shooting service is here for whatever you drive.</p>
+    </div>
+    <div class="svc-grid">
+      <article class="svc reveal">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18v3h3l6.3-6.3a4 4 0 0 0 5.4-5.4l-2.1 2.1-2.1-.6-.6-2.1z"/></svg></div>
+        <h3>Mercedes-Benz Service &amp; Repair</h3>
+        <p>From routine service to the repairs other shops would rather hand to the dealer &mdash; diagnosed properly and fixed right the first time.</p>
+      </article>
+      <article class="svc reveal">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-4.35-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 11c0 5.65-7 10-7 10z"/></svg></div>
+        <h3>Classic Benz Care</h3>
+        <p>Older and classic Mercedes get the patient, knowledgeable hands they deserve &mdash; the kind of care long-time owners drive out of their way to find.</p>
+      </article>
+      <article class="svc reveal">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v3M12 18v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M3 12h3M18 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/><circle cx="12" cy="12" r="3.4"/></svg></div>
+        <h3>A/C Service &amp; Repair</h3>
+        <p>Florida-hot cabin? A/C diagnosed and repaired &mdash; often same day &mdash; so the vents blow ice-cold again before you leave for the weekend.</p>
+      </article>
+      <article class="svc reveal">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h3l2-7 3 14 2-9 2 5h6"/></svg></div>
+        <h3>Diagnostics</h3>
+        <p>A warning light isn&rsquo;t a guessing game here. We read the car, trace the real cause, and tell you straight what actually needs doing.</p>
+      </article>
+      <article class="svc reveal">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3.4"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3"/></svg></div>
+        <h3>Brakes &amp; Maintenance</h3>
+        <p>Brakes, fluids, belts and scheduled upkeep done properly &mdash; the maintenance that keeps small things from turning into big ones.</p>
+      </article>
+      <article class="svc reveal">
+        <div class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17a2 2 0 1 0 4 0 2 2 0 0 0-4 0zM15 17a2 2 0 1 0 4 0 2 2 0 0 0-4 0z"/><path d="M5 17H3v-6l3-5h9l4 5h2v6h-2M9 17h6"/></svg></div>
+        <h3>All Makes &amp; Models</h3>
+        <p>You don&rsquo;t need a Mercedes to be looked after here. Bring whatever you drive &mdash; the same honest work and fair pricing apply.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SPECIALIST BAND ============ -->
+<section class="spec" aria-labelledby="spec-title">
+  <div class="wrap spec-grid">
+    <div class="reveal">
+      <p class="eyebrow">The specialist difference</p>
+      <h2 id="spec-title">Dealer-level Benz knowledge, <em>a fraction of the bill.</em></h2>
+      <p>There&rsquo;s a real difference between a shop that <em>can</em> take a Mercedes and one that genuinely knows them. Carlisle&rsquo;s built its reputation on exactly that depth &mdash; the shop&rsquo;s specialist, John, is the name Lakeland Benz owners pass along to each other, from daily-driver sedans to the classics and AMG cars most shops won&rsquo;t touch.</p>
+      <p>Customers keep coming back for the reasons the reviews repeat: honest answers, work done right the first time, and a bill that lands well under the dealer &mdash; often after being told elsewhere that a fix would cost thousands more than it actually should.</p>
+      <blockquote class="pullquote">&ldquo;Knows more about Mercedes than Mercedes does &mdash; and a lot cheaper than the dealer.&rdquo;<cite>Hugh Paulk &middot; Google review</cite></blockquote>
+      <div class="pillars">
+        <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><div><b>Mercedes depth</b><span>Modern, classic and AMG Benz experience most shops can&rsquo;t match.</span></div></div>
+        <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><div><b>A fraction of dealer cost</b><span>The same repair, without the dealer markup.</span></div></div>
+        <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><div><b>Straight answers</b><span>Told what you really need &mdash; not what pads the invoice.</span></div></div>
+        <div class="pillar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6L9 17l-5-5"/></svg><div><b>Every make welcome</b><span>Benz is the specialty; honest repair is for everyone.</span></div></div>
+      </div>
+    </div>
+    <figure class="spec-figure reveal" style="margin:0">
+      <img src="https://images.unsplash.com/photo-1676222618736-65c42193b409?w=1000&q=70&fit=crop&auto=format" alt="A classic Mercedes-Benz coupe with chrome grille and round headlights" loading="lazy">
+      <figcaption class="tag">Classic Benz care &mdash; the work we&rsquo;re known for</figcaption>
+    </figure>
+  </div>
+</section>
+
+<!-- ============ PROOF / STORIES ============ -->
+<section class="proof" aria-labelledby="proof-title">
+  <div class="wrap">
+    <div class="sec-head center">
+      <p class="eyebrow center light">Straight from the reviews</p>
+      <h2 id="proof-title">The kind of work owners <em>talk about</em></h2>
+      <p>The reasons Lakeland drivers keep bringing their cars &mdash; Benz and everything else &mdash; back to Carlisle&rsquo;s.</p>
+    </div>
+    <div class="story-grid">
+      <article class="story reveal">
+        <div class="big">Ice&nbsp;cold, <em>same&nbsp;day</em></div>
+        <h3>A/C compressor turned around fast</h3>
+        <p>One customer came in for an A/C compressor and had it handled the same day &mdash; back on the road with vents blowing ice-cold, at a price they called more than reasonable.</p>
+      </article>
+      <article class="story reveal">
+        <div class="big"><em>Thousands</em> saved</div>
+        <h3>Saved from an unnecessary repair</h3>
+        <p>Told elsewhere a job would run into the thousands, a driver brought it here instead &mdash; and left having spent a fraction of that, on the work that actually needed doing.</p>
+      </article>
+      <article class="story reveal">
+        <div class="big"><em>20+</em> years</div>
+        <h3>The Benz owner&rsquo;s specialist</h3>
+        <p>Long-time Mercedes owners &mdash; some two decades and several Benzes in &mdash; call this, without question, the best specialist they&rsquo;ve encountered for classic Benz care.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ REVIEWS ============ -->
+<section id="reviews" aria-labelledby="rev-title">
+  <div class="wrap">
+    <div class="sec-head center">
+      <p class="eyebrow center">In their words</p>
+      <h2 id="rev-title">141 reviews. <em>Here are three.</em></h2>
+      <p>A snapshot of what Lakeland drivers say after bringing their Mercedes &mdash; and everything else &mdash; to Carlisle&rsquo;s.</p>
+    </div>
+    <div class="rev-grid">
+      <article class="rev reveal">
+        <div class="qm" aria-hidden="true">&ldquo;</div>
+        <div class="stars" aria-label="5 out of 5 stars">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+        </div>
+        <p>John knows more about Mercedes than Mercedes does &mdash; and a lot cheaper than the dealer. He&rsquo;s taken great care of my SL55 AMG. Wouldn&rsquo;t take it anywhere else.</p>
+        <div class="who"><span class="av" aria-hidden="true">H</span><div><b>Hugh Paulk</b><span>Google review</span></div></div>
+      </article>
+      <article class="rev reveal">
+        <div class="qm" aria-hidden="true">&ldquo;</div>
+        <div class="stars" aria-label="5 out of 5 stars">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+        </div>
+        <p>We&rsquo;ve owned Mercedes for over twenty years and this is, without question, the best specialist we have encountered. The classic Benz care here is second to none.</p>
+        <div class="who"><span class="av" aria-hidden="true">A</span><div><b>Ali Block</b><span>Google review</span></div></div>
+      </article>
+      <article class="rev reveal">
+        <div class="qm" aria-hidden="true">&ldquo;</div>
+        <div class="stars" aria-label="5 out of 5 stars">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></svg>
+        </div>
+        <p>Had my A/C compressor done same day &mdash; blowing ice cold again by the afternoon, and at a very reasonable price. Fast, honest, and knows what he&rsquo;s doing.</p>
+        <div class="who"><span class="av" aria-hidden="true">M</span><div><b>Matt Wright</b><span>Google review</span></div></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="gallery" aria-labelledby="gal-title">
+  <div class="wrap">
+    <div class="sec-head center">
+      <p class="eyebrow center">In the bay</p>
+      <h2 id="gal-title">The cars we <em>love to look after</em></h2>
+      <p>From daily Benz service to the classics owners bring from across the county &mdash; and every other make in between.</p>
+    </div>
+    <div class="gal-grid">
+      <figure class="gal reveal" style="margin:0"><img src="https://images.unsplash.com/photo-1661297663391-8e01b41c8b7f?w=800&q=68&fit=crop&auto=format" alt="A blue classic Mercedes-Benz 190SL convertible parked on a brick drive" loading="lazy"><figcaption>Classic Benz care</figcaption></figure>
+      <figure class="gal reveal" style="margin:0"><img src="https://images.unsplash.com/photo-1698612769032-498c185cb333?w=800&q=68&fit=crop&auto=format" alt="Front of a black classic Mercedes-Benz roadster with its headlights on" loading="lazy"><figcaption>Mercedes-Benz service &amp; repair</figcaption></figure>
+      <figure class="gal reveal" style="margin:0"><img src="https://images.unsplash.com/photo-1624343747608-85a728776125?w=800&q=68&fit=crop&auto=format" alt="Front grille and star of a black Mercedes-Benz coupe" loading="lazy"><figcaption>All makes &amp; models welcome</figcaption></figure>
+    </div>
+    <p class="placeholder-note"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg> Demo photos are stock placeholders &mdash; we&rsquo;ll swap in real photos of your shop, team and cars before launch.</p>
+  </div>
+</section>
+
+<!-- ============ LOCATION / CONTACT ============ -->
+<section id="visit" aria-labelledby="visit-title">
+  <div class="wrap">
+    <div class="sec-head">
+      <p class="eyebrow">Find us</p>
+      <h2 id="visit-title">On S Lake Parker Ave in Lakeland</h2>
+      <p>Easy to reach from anywhere in Lakeland. Call or text with your car and the symptom, and we&rsquo;ll get you looked after.</p>
+    </div>
+    <div class="contact-grid">
+      <div>
+        <div class="info-card">
+          <div class="info-row">
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></span>
+            <div>
+              <div class="lbl">Address</div>
+              <a href="https://www.google.com/maps/dir/?api=1&destination=324+S+Lake+Parker+Ave+Lakeland+FL+33801" target="_blank" rel="noopener">324 S Lake Parker Ave<br>Lakeland, FL 33801</a>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></span>
+            <div>
+              <div class="lbl">Phone &amp; text</div>
+              <a href="tel:+18636830895">(863) 683-0895</a>
+              <div class="sub">Call to book, or text a quick question &mdash; we answer both.</div>
+            </div>
+          </div>
+          <div class="info-row">
+            <span class="ic" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+            <div>
+              <div class="lbl">Scheduling</div>
+              <span class="val">Call or text ahead for availability</span>
+              <div class="sub">Tell us the car and the symptom and we&rsquo;ll get you in.</div>
+            </div>
+          </div>
+          <div class="contact-cta">
+            <a class="btn btn-primary" href="tel:+18636830895"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> Call now</a>
+            <a class="btn btn-ghost" href="sms:+18636830895"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Text us</a>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="map-card">
+          <div class="map-visual" aria-hidden="true">
+            <span class="road"></span>
+            <span class="map-pin"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg> Carlisle&rsquo;s Auto Service</span>
+          </div>
+          <div class="mc-foot">
+            <div class="a">324 S Lake Parker Ave<span>Lakeland, FL 33801</span></div>
+            <a class="btn btn-dark" href="https://www.google.com/maps/dir/?api=1&destination=324+S+Lake+Parker+Ave+Lakeland+FL+33801" target="_blank" rel="noopener">Get directions</a>
+          </div>
+        </div>
+        <div class="callout">
+          <h3>Own a Mercedes in Lakeland?</h3>
+          <p>Whether it&rsquo;s a new Benz, a well-loved classic, or an AMG that deserves a specialist &mdash; call or text and get it looked at by someone who truly knows the marque.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="final" aria-labelledby="final-title">
+  <div class="wrap">
+    <p class="eyebrow center light">Ready when you are</p>
+    <h2 id="final-title">Give your Mercedes <em>the specialist.</em></h2>
+    <p>Join the Lakeland drivers who trust Carlisle&rsquo;s with everything from classic Benz care to same-day A/C &mdash; and honest repair for every other make in the driveway.</p>
+    <div class="hero-cta">
+      <a class="btn btn-onhero" href="tel:+18636830895"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg> (863) 683-0895</a>
+      <a class="btn btn-outline-lt" href="sms:+18636830895"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg> Send a text</a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FOOTER ============ -->
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <div class="foot-brand">Carlisle&rsquo;s Auto Service<span>Mercedes-Benz Specialist &middot; Auto Repair &middot; Lakeland, FL</span></div>
+      </div>
+      <div class="foot-contact">
+        <a href="https://www.google.com/maps/dir/?api=1&destination=324+S+Lake+Parker+Ave+Lakeland+FL+33801" target="_blank" rel="noopener">324 S Lake Parker Ave, Lakeland, FL 33801</a><br>
+        <a href="tel:+18636830895">(863) 683-0895</a> &middot; <a href="sms:+18636830895">Text us</a><br>
+        4.6 &#9733; &middot; 141 Google reviews
+      </div>
+      <div class="foot-contact">
+        <a href="#services">Services</a><br>
+        <a href="#reviews">Reviews</a><br>
+        <a href="#visit">Visit &amp; contact</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span class="credit">Website by <a href="https://wilsoninnovations.net" target="_blank" rel="noopener"><b>Wilson Innovations</b></a></span>
+      <span>&copy; <span id="yr">2026</span> Carlisle&rsquo;s Auto Service. All rights reserved.</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+  document.getElementById('yr').textContent = new Date().getFullYear();
+  (function(){
+    var els = document.querySelectorAll('.reveal');
+    if(!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches){
+      els.forEach(function(e){e.classList.add('in');});
+      return;
+    }
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){ en.target.classList.add('in'); io.unobserve(en.target); }
+      });
+    }, {threshold:0.14, rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(e){io.observe(e);});
+  })();
+</script>
+</body>
+</html>
